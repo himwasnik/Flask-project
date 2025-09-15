@@ -1,0 +1,13 @@
+version: "3.8"
+
+services:
+  flaskapp:
+    build: .
+    container_name: flask-web-app
+    ports:
+      - "5000:5000"
+    environment:
+      - FLASK_ENV=development
+    volumes:
+      - ./data:/main/instance
+
